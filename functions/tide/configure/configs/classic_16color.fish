@@ -43,6 +43,8 @@ tide_jobs_bg_color black
 tide_jobs_color green
 tide_kubectl_bg_color black
 tide_kubectl_color blue
+tide_meson_bg_color brblack
+tide_meson_color magenta
 tide_nix_shell_bg_color black
 tide_nix_shell_color brblue
 tide_node_bg_color black

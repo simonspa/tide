@@ -57,6 +57,9 @@ tide_left_prompt_prefix ''
 tide_left_prompt_separator_diff_color 
 tide_left_prompt_separator_same_color 
 tide_left_prompt_suffix 
+tide_meson_bg_color 606060
+tide_meson_color 39207C
+tide_meson_icon 
 tide_nix_shell_bg_color 444444
 tide_nix_shell_color 7EBAE4
 tide_node_bg_color 444444
